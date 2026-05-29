@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+    
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sotatek Exam</title>
+    <link rel="stylesheet" href="style.css">
+    
+</head>
+<body>
+    <nav class="nav-bar">
+        <div class="logo">Nike Shop</div>
+        <button class="cart">
+            🛒 <span class="cart-badge" id="global-cart-badge">0</span>
+        </button>
+    </nav>
+
+    <div class="product-list">
+        <div class="wrapper">
+            <img class="img" src="https://cdn.hstatic.net/products/200000278317/al-giay-da-bong-nike-phantom-6-high-academy-tf-hq2277-446-xanh-trang-1_197e03b2bb4b4a929a11179ab77b4fd4_master.jpg">
+            <div class="product-details">
+                <p class="price">2,000,000VND</p>
+                <p class="title">NIKE PHANTOM 6 HIGH ACADEMY TF</p>
+                <button class="btn">Thêm vào giỏ hàng</button>
+            </div>
+        </div>
+        <div class="wrapper">
+            <img class="img" src="https://static.nike.com/a/images/t_web_pdp_535_v2/f_auto,u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/e488d16e-4b03-494a-9f10-ee548b079ed5/AIR+FORCE+1+%2707+LV8.png">
+            <div class="product-details">
+                <p class="price">3,510,000VND</p>
+                <p class="title">Air Force 1 '07 LV8 'Denim'</p>
+                <button class="btn">Thêm vào giỏ hàng</button>
+            </div>
+        </div>
+        <div class="wrapper">
+            <img class="img" src="https://static.nike.com/a/images/t_web_pdp_535_v2/f_auto,u_126ab356-44d8-4a06-89b4-fcdcc8df0245,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/2dd1444e-57de-43e3-9183-3d2469d02719/AIR+JORDAN+4+RM.png">
+            <div class="product-details">
+                <p class="price">3,200,000VND</p>
+                <p class="title">Air Jordan 4 RM</p>
+                <button class="btn">Thêm vào giỏ hàng</button>
+            </div>
+        </div>
+        <div class="wrapper">
+            <img class="img" src="https://static.nike.com/a/images/t_web_pdp_535_v2/f_auto,u_126ab356-44d8-4a06-89b4-fcdcc8df0245,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/a3fbec5c-475b-4cd4-bd91-9057bee1b6c2/AIR+JORDAN+1+LOW+G+SPK.png">
+            <div class="product-details">
+                <p class="price">4,990,000VND</p>
+                <p class="title">Air Jordan 1 Low G Spiked</p>
+                <button class="btn">Thêm vào giỏ hàng</button>
+            </div>
+        </div>
+        <div class="wrapper">
+            <img class="img" src="https://static.nike.com/a/images/t_web_pdp_535_v2/f_auto,u_126ab356-44d8-4a06-89b4-fcdcc8df0245,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/61fc5cf5-0233-4aeb-b610-f8194c0e3235/AIR+JORDAN+1+MID.png">
+            <div class="product-details">
+                <p class="price">3,600,000VND</p>
+                <p class="title">Air Jordan 1 Mid</p>
+                <button class="btn">Thêm vào giỏ hàng</button>
+            </div>
+        </div>
+        <div class="wrapper">
+            <img class="img" src="https://static.nike.com/a/images/t_web_pdp_535_v2/f_auto,u_126ab356-44d8-4a06-89b4-fcdcc8df0245,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/6667b566-4a3b-4f72-a787-2b9f5f133216/WMNS+AIR+JORDAN+4+RETRO+TEX.png">
+            <div class="product-details">
+                <p class="price">6,200,000VND</p>
+                <p class="title">Air Jordan 4 Retro 'Pearl Pink and Iced Carmine'</p>
+                <button class="btn">Thêm vào giỏ hàng</button>
+            </div>
+        </div>
+    </div>
+    
+    <div class="cart-modal" id="cart-modal">
+        <div class="cart-content">
+            <span class="close-cart" id="close-cart">&times;</span>
+            <h2>Giỏ hàng của bạn</h2>
+            <div id="cart-items-container"></div>
+            <div class="cart-footer">
+                <h3>Tổng cộng: <span id="cart-total">0VND</span></h3>
+                <button class="checkout-btn" id="checkout-btn">Thanh toán</button>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
